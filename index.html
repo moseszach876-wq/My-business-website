@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bugema University Gym</title>
+
+    <!-- Google Font -->
+    <link href="url('https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@300..800&family=Merriweather:wght@300..900&display=swap')" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="logo">Bugema University Gym</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#trainers">Trainers</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Bugema University Gym</h1>
+            <p>Train hard, stay healthy, and achieve your fitness goals.</p>
+            <button onclick="joinNow()">Join Now</button>
+        </div>
+    </section>
+
+    <!-- Programs -->
+    <section id="programs" class="section">
+        <h2>Our Programs</h2>
+        <div class="program-list">
+            <div class="program-card">
+                <h3>Strength Training</h3>
+                <p>Build muscle and increase your strength with guided workout plans.</p>
+            </div>
+
+            <div class="program-card">
+                <h3>Cardio Fitness</h3>
+                <p>Boost your endurance with our cardio machines and group classes.</p>
+            </div>
+
+            <div class="program-card">
+                <h3>Yoga & Flexibility</h3>
+                <p>Improve flexibility, balance, and mind-body connection.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers -->
+    <section id="trainers" class="section trainers-section">
+        <h2>Meet Our Trainers</h2>
+        <div class="trainer-list">
+            <div class="trainer-card">
+                <img src="images/david.jpg" alt="Trainer">
+                <h3>David Kitumba</h3>
+                <p>Strength and Conditioning Coach</p>
+            </div>
+            <div class="trainer-card">
+                <img src="images/Zach.jpg" alt="Trainer">
+                <h3>Moses Zach</h3>
+                <p>Yoga and Wellness Instructor</p>
+            </div>
+            <div class="trainer-card">
+                <img src="images/moses25.jpeg" alt="Trainer">
+                <h3>Ronnie Coleman</h3>
+                <p>Guest Trainer</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact-section">
+        <h2>Contact Us</h2>
+        <form class="contact-form" onsubmit="return sendMessage(event)">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 Bugema University Gym. All Rights Reserved.</p>
+    </footer>
+    <footer>
+        <a href="">programs</a>
+        <a href="#trainners">Trainers</a>
+        <a href="">contact</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
